@@ -2,6 +2,7 @@
 
 # ⚡ AMA Mazing
 
+AMA Code Coming Soon!
 
 [![Visit AMAMazing.dev](https://img.shields.io/badge/🌐_LIVE_PORTFOLIO-AMAMazing.dev-6366f1?style=for-the-badge&labelColor=0f172a)](https://www.amamazing.dev/)
 
